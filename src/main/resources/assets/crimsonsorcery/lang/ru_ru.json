@@ -1,0 +1,19 @@
+{
+  "item.crimsonsorcery.crimson_essence": "Багровая эссенция",
+  "item.crimsonsorcery.crimson_crown": "Багровая корона",
+  "item.crimsonsorcery.crimson_robe": "Багровая мантия",
+  "item.crimsonsorcery.crimson_leggings": "Багровые поножи",
+  "item.crimsonsorcery.crimson_boots": "Багровые сапоги",
+  "creativetab.crimsonsorcery.main": "Багровая магия",
+  "tooltip.crimsonsorcery.set_bonus": "Полный комплект: магия хаоса, нет урона от падения",
+  "tooltip.crimsonsorcery.keys": "R - Хекс-луч, G - Волна, V - Полёт, B - Барьер, Z - Искажение реальности",
+  "message.crimsonsorcery.cooldown": "Перезарядка: %s с",
+  "message.crimsonsorcery.flight_on": "Полёт включён (двойное нажатие прыжка)",
+  "message.crimsonsorcery.flight_off": "Полёт выключен",
+  "key.categories.crimsonsorcery": "Багровая магия",
+  "key.crimsonsorcery.hex_bolt": "Хекс-луч",
+  "key.crimsonsorcery.wave": "Телекинетическая волна",
+  "key.crimsonsorcery.flight": "Переключить полёт",
+  "key.crimsonsorcery.barrier": "Хаос-барьер",
+  "key.crimsonsorcery.warp": "Искажение реальности"
+}

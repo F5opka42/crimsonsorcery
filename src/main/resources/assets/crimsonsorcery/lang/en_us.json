@@ -1,0 +1,19 @@
+{
+  "item.crimsonsorcery.crimson_essence": "Crimson Essence",
+  "item.crimsonsorcery.crimson_crown": "Crimson Crown",
+  "item.crimsonsorcery.crimson_robe": "Crimson Robe",
+  "item.crimsonsorcery.crimson_leggings": "Crimson Leggings",
+  "item.crimsonsorcery.crimson_boots": "Crimson Boots",
+  "creativetab.crimsonsorcery.main": "Crimson Sorcery",
+  "tooltip.crimsonsorcery.set_bonus": "Full set: chaos magic, no fall damage",
+  "tooltip.crimsonsorcery.keys": "R - Hex Bolt, G - Wave, V - Flight, B - Barrier, Z - Reality Warp",
+  "message.crimsonsorcery.cooldown": "Cooldown: %s s",
+  "message.crimsonsorcery.flight_on": "Flight enabled (double-tap jump)",
+  "message.crimsonsorcery.flight_off": "Flight disabled",
+  "key.categories.crimsonsorcery": "Crimson Sorcery",
+  "key.crimsonsorcery.hex_bolt": "Hex Bolt",
+  "key.crimsonsorcery.wave": "Telekinetic Wave",
+  "key.crimsonsorcery.flight": "Toggle Flight",
+  "key.crimsonsorcery.barrier": "Chaos Barrier",
+  "key.crimsonsorcery.warp": "Reality Warp"
+}

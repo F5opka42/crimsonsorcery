@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="crimsonsorcery"
+version="1.0.0"
+displayName="Crimson Sorcery"
+description='''
+Костюм Багровой чародейки и сила хаоса: хекс-луч, телекинетическая волна, полёт, хаос-барьер и искажение реальности.
+'''
+
+[[dependencies.crimsonsorcery]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.crimsonsorcery]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
